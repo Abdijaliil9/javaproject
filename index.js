@@ -73,10 +73,15 @@ sendOrderBtn.addEventListener("click", () => {
     const location = document.getElementById("location").value;
     const message = document.getElementById("message").value;
 
-    if (name === "" || email === "" || location === "" || message ==="") {
+    if (name ===  "" || email === "" || location === "" || message ==="") {
         alert("Fadlan buuxi dhammaan xogta muhiimka ah");
         return;
     }
+    if (/\d/.test(name)) {
+    alert("Magaca wa ino ka koban yahy xarfo kaliya ❌");
+    return;
+}
+
 
     // Ku qor HTML-ka
     resultText.innerHTML = `
